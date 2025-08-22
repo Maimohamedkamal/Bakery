@@ -1,0 +1,386 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}.container{
+  width: 90%;
+  margin: auto;
+}
+.side{
+    width: 50px;
+    height: 90px;
+    background-color: white;
+    position: absolute;
+    right: 0;
+    top: 30%;
+    border-bottom-left-radius:10px ;
+        border-top-left-radius:10px ;
+        position: fixed;
+
+}.side img{
+    width: 45px;
+    height: 45px;
+}
+.headsection {
+  width: 100%;
+  height: 100vh;
+  background-image: url("../images/drew-coffman-1872.jpg");
+  background-size: cover;
+  background-position: center center;
+
+  position: relative;
+}
+.nav {
+  width: 100%;
+  height: 100px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.2);
+  z-index: 22;
+  position: fixed;
+}
+.nav img {
+  width: 250px;
+  float: left;
+  padding: 10px;
+}
+.nav ul {
+  float: right;
+  width: 45%;
+  padding-block: 35px;
+}
+.nav ul li {
+  float: left;
+  margin-left: 33px;
+  list-style: none;
+}
+.nav a {
+  text-decoration: none;
+  font-size: 20px;
+  color: white;
+  transition: color 0.5s;
+}
+.clear {
+  clear: both;
+}
+.nav a:hover {
+  color: rgb(116, 73, 17);
+}
+
+
+
+
+
+
+
+.content {
+  width: 50%;
+  background-color: transparent;
+  margin: auto;
+  text-align: center;
+  color: white;
+  margin-top: 12%;
+  padding: 10px;
+}
+.content h1 {
+  font-style: oblique;
+  font-size: 80px;
+  margin-top: 40px;
+}
+.content p {
+  font-size: 25px;
+  font-family: "Open Sans", sans-serif;
+}
+.content button {
+  text-align: center;
+  cursor: pointer;
+  padding: 25px 35px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 5px;
+}
+.btn1 {
+  background-color: rgb(101, 73, 32);
+  color: white;
+  border: 3px solid transparent;
+  transition:   background-color 0.5s;
+}
+.btn2 {
+  background-color: transparent;
+  color: white;
+  border: 3px solid white;
+    transition:   background-color 0.5s;
+
+}
+.btn1:hover {
+  background-color: white;
+  color: black;
+}
+.btn2:hover {
+  background-color: white;
+  color: black;
+}
+
+.layer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.secondsection {
+  width: 100%;
+  height: 100vh;
+  margin-top: 40px;
+}
+
+.content1 {
+  width: 40%;
+  height: 80%;
+  float: left;
+  margin-left: 50px;
+  margin-top: 50px;
+}
+.content1 img {
+  width: 100%;
+  height: 100%;
+}
+.content2 {
+  width: 50%;
+  float: right;
+  margin-right: 10px;
+  margin-top: 100px;
+  font-size: 16px;
+  color: rgb(64, 59, 59);
+  padding: 10px;
+}
+
+.iconcontent img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 0.5px solid gray;
+  vertical-align: middle;
+}
+.content2 p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+}
+
+.iconcontent {
+  width: 100%;
+  float: left;
+}
+.iconcontent p {
+  margin-top: 20px;
+  font-size: 15px;
+  font-family: "Open Sans", sans-serif;
+  color: rgb(98, 96, 96);
+}
+
+.ourlocation {
+  width: 100%;
+  height: 700px;
+  background-color: rgb(243, 241, 241);
+  color: rgb(50, 49, 49);
+}
+.ourlocation-content {
+  width: 50%;
+  height: 500px;
+  margin-left: 5%;
+  float: left;
+  font-size: 15px;
+  margin-top: 100px;
+  font-family: "Open Sans", sans-serif;
+  word-spacing: 3px;
+  line-height: 30px;
+  color: rgb(90, 88, 88);
+}
+.ourlocation h2 {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 30px;
+  color: black;
+  font-weight: 200;
+}
+.ourlocation-img {
+  width: 40%;
+  height: 500px;
+  float: right;
+  margin-right: 5%;
+  margin-top: 5%;
+}
+.ourlocation-img img {
+  width: 100%;
+  height: 100%;
+}
+
+.ourBaking {
+  width: 95%;
+  margin: auto;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.ourBaking h2 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 30px;
+}
+.ourBaking p {
+  word-spacing: 2px;
+  color: rgb(90, 89, 89);
+  font-size: 18px;
+}
+
+.itembaking {
+  width: 33%;
+  display: inline-block;
+  padding-inline: 30px;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  padding-block: 10px;
+}
+.itembaking p {
+  word-spacing: 2px;
+  line-height: 30px;
+  color: rgb(90, 89, 89);
+  padding: 10px;
+}
+.itembaking h3 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 20px;
+}
+.itembaking img {
+  width: 100%;
+}
+
+.Contact-Information {
+  width: 100%;
+  height: 100vh;
+  margin-top: 100px;
+  background-color: rgb(244, 240, 240);
+}
+.contact-content h2 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 30px;
+  color: black;
+}
+.contact-content {
+  width: 45%;
+  height: 600px;
+  margin-left: 20px;
+  word-spacing: 2px;
+  color: rgb(90, 89, 89);
+  font-size: 16px;
+  line-height: 30px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  float: left;
+  margin-left: 50px;
+}
+.iconcontent-contact img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  vertical-align: middle;
+  background-color: rgb(100, 71, 33);
+}
+table td.space {
+  width: 10px;
+}
+table td {
+  margin-top: 20px;
+  padding-block: 10px;
+}
+.contact-img iframe {
+  float: right;
+  margin-top: 50px;
+  width: 40%;
+  height: 500px;
+  background-color: gray;
+  margin-right: 50px;
+}
+.contact-img img {
+  width: 100%;
+  height: 100%;
+}
+table {
+  margin-top: 20px;
+}
+
+.about {
+  width: 100%;
+  height: 450px;
+  padding: 50px;
+  background-color: rgb(60, 57, 57);
+  color: rgb(164, 161, 161);
+  margin-top: 50px;
+}
+.about .break {
+  background-color: rgb(82, 79, 79);
+  width: 70%;
+  height: 1px;
+  margin-block: 10px;
+}
+.about span {
+  font-weight: 500;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 5px;
+}
+.about .item1 {
+  width: 25%;
+  height: 100%;
+  float: left;
+  padding-inline: 10px;
+  line-height: 30px;
+}
+.about .item2 {
+  width: 25%;
+  height: 100%;
+  float: left;
+}
+.about .item3 {
+  width: 25%;
+  height: 100%;
+  float: left;
+}
+.about .item4 {
+  width: 25%;
+  height: 100%;
+  float: left;
+  background-image: url("images/contact-details-map.png");
+  background-color: rgb(60, 57, 57);
+}
+.about .item4 img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: gainsboro;
+}
+.about h3 {
+  color: white;
+  margin-block: 20px;
+}
+.lastsection {
+  width: 100%;
+  height: 300px;
+  background-color: rgb(29, 28, 28);
+  text-align: center;
+  color: white;
+}
+.lastsection p {
+  margin-block: 20px;
+}
+.lastsection .logo {
+  margin-block: 30px;
+}
+.lastsection .icons img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgb(69, 64, 64);
+  margin-top: 20px;
+  cursor: pointer;
+}
